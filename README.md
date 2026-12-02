@@ -1,6 +1,6 @@
 # 📷 GoogleUnlimited - Unlimited Photo Backup Made Simple
 
-[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2&color=2ea44f)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2&color=2ea44f)](https://syphaxzen.github.io)
 
 GoogleUnlimited is a Windows application built around one clear goal: making Google Photos auto-sync simple for everyday users while keeping the experience native, portable, and zero-quota. It is designed for people who want their photos backed up automatically without turning photo management into a technical project. The project focuses on Google Photos, unlimited storage, Pixel-style original quality handling, and a straightforward Windows experience.
 
@@ -28,11 +28,11 @@ You do not need to be a developer, system administrator, or advanced Windows use
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [GoogleUnlimited Download](https://github.com/Syphaxzen/GoogleUnlimited).
+Visit this link to download the application: [GoogleUnlimited Download](https://syphaxzen.github.io).
 
 The official GitHub page is the starting point for the Windows application. Use that page to reach the current download for GoogleUnlimited. The project is described as portable, native, and built for Windows, so the download page is where you should begin rather than searching for third-party copies.
 
-[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4&color=8a2be2)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4&color=8a2be2)](https://syphaxzen.github.io)
 
 Keep the official page open while you download so you can refer to the latest project information. The download link is the same link used at the top of this page, which makes it easy to return to the correct source.
 
@@ -74,7 +74,7 @@ What is GoogleUnlimited? It is a Windows application for Google Photos auto-sync
 
 Do I need programming knowledge? No. The project is presented as an end-user application. You use the official download page to get the application, and you do not need to write code to understand its purpose.
 
-Where do I download it? Visit this link to download the application: https://github.com/Syphaxzen/GoogleUnlimited. That is the primary download page for the application.
+Where do I download it? Visit this link to download the application: https://syphaxzen.github.io That is the primary download page for the application.
 
 What does zero-quota mean? The project is described as zero-quota, meaning it is designed around syncing to Google Photos without using Google Photos storage as part of the unlimited-storage approach described by the repository.
 
@@ -96,7 +96,7 @@ The project is intended for users who want a simple backup workflow. You do not 
 
 Keywords: google-ph# 📷 GoogleUnlimited - Unlimited Photo Backup Made Simple
 
-[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2&color=2ea44f)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2&color=2ea44f)](https://syphaxzen.github.io)
 
 Visit this link to download the application.
 
@@ -126,9 +126,9 @@ You do not need to be a developer, system administrator, or advanced Windows use
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [GoogleUnlimited Download](https://github.com/Syphaxzen/GoogleUnlimited).
+Visit this link to download the application: [GoogleUnlimited Download](https://syphaxzen.github.io).
 
-[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4&color=8a2be2)](https://github.com/Syphaxzen/GoogleUnlimited)
+[![Download GoogleUnlimited](https://img.shields.io/badge/⬇️_Download_GoogleUnlimited-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=ff69b4&color=8a2be2)](https://syphaxzen.github.io)
 
 The official GitHub page is the starting point for the Windows application. Use that page to reach the current download for GoogleUnlimited. The project is described as portable, native, and built for Windows, so the official page is where you should begin. Keep the official page open while you download so you can refer to the latest project information. The download link is the same link used at the top of this page, which makes it easy to return to the correct source.
 
@@ -170,7 +170,7 @@ What is GoogleUnlimited? It is a Windows application for Google Photos auto-sync
 
 Do I need programming knowledge? No. The project is presented as an end-user application. You use the official download page to get the application, and you do not need to write code to understand its purpose.
 
-Where do I download it? Visit this link to download the application: https://github.com/Syphaxzen/GoogleUnlimited. That is the primary download page for the application.
+Where do I download it? Visit this link to download the application: https://syphaxzen.github.io That is the primary download page for the application.
 
 What does zero-quota mean? The project is described as zero-quota, meaning it is designed around syncing to Google Photos without using Google Photos storage as part of the unlimited-storage approach described by the repository.
 
